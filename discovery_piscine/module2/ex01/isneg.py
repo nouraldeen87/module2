@@ -1,3 +1,4 @@
+#!/usr/bin/python3
 number=int(input())
 if number>0:
     print("This number is positive.")
