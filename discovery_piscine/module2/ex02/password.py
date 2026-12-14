@@ -1,3 +1,4 @@
+#!/usr/bin/python3
 entered_password = input("Enter password: ")
 password = "Python is awesome"
 
